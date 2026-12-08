@@ -1,14 +1,14 @@
 # 素问名片指标快照 —— 由 scripts/sooon-card-snapshot.py 定时刷新（GitHub Actions 每天 10:30）
 # 自动化跑不了时，手动改这份文件即可；hero-card 里读不到 streak_days 会整块隐藏（优雅降级）。
-fetched_at: "2026-12-07"
+fetched_at: "2026-12-08"
 source: "https://sooon.ai/s/r/3KVBGlekVOmXSoSaXOP4lK"
 display_name: "水狮子"
-streak_days: 643           # 连续打卡（天）
-total_checkin_days: 655    # 总打卡（天）
-contribution: 11111        # 总贡献值
-adopted: 4762            # 被采纳回答数
-answered: 8295           # 回答总数
-quick_answer_days: 525    # 抢答天数
-subscribed: 757           # 连续订阅（天）
-subscribe_total: 798       # 订阅区间总天数
+streak_days: 644           # 连续打卡（天）
+total_checkin_days: 656    # 总打卡（天）
+contribution: 11173        # 总贡献值
+adopted: 4771            # 被采纳回答数
+answered: 8313           # 回答总数
+quick_answer_days: 527    # 抢答天数
+subscribed: 758           # 连续订阅（天）
+subscribe_total: 799       # 订阅区间总天数
 stdev_minutes: 17          # 打卡时间标准差（分钟）
