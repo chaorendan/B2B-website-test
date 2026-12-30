@@ -1,0 +1,26 @@
+{%- comment -%}
+  首页「站点规模」刻度条。
+  数据全部取自 site 对象，构建时自动更新，不需要手改任何数字。
+  刻意不显示总字数：那要把 39 篇正文逐篇 markdownify，构建变慢且数字随标点浮动。
+{%- endcomment -%}
+{%- assign newest = site.posts.first -%}
+<section class="site-stats" aria-label="站点规模">
+  <ul class="site-stats__list">
+    <li class="site-stats__item">
+      <b>{{ site.posts.size }}</b>
+      <span>篇文章</span>
+    </li>
+    <li class="site-stats__item">
+      <b>{{ site.data.categories.size }}</b>
+      <span>个分类</span>
+    </li>
+    <li class="site-stats__item">
+      <b>{{ site.columns.size }}</b>
+      <span>个专栏</span>
+    </li>
+    <li class="site-stats__item site-stats__item--date">
+      <b>{{ newest.date | date: "%Y.%m" }}</b>
+      <span>更新至</span>
+    </li>
+  </ul>
+</section>

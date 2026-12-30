@@ -18,6 +18,8 @@ lang: "zh"
   <a class="tile" href="{{ '/about/' | relative_url }}"><b>👤 关于我</b><span>更完整的经历、技能与联系方式</span></a>
 </div>
 
+{% include site-stats.html %}
+
 {% include featured.html %}
 
 {% include latest-posts.html %}

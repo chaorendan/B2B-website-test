@@ -268,3 +268,28 @@
   pointer-events:none;
   contain:strict;
 }
+
+/* ---------- 首页站点规模刻度条 ----------
+   四格数字 + 上下细线，无标题：它是一条刻度，不是一块卡片。
+   数据由 _includes/site-stats.html 从 site 对象取，构建时自动更新。 */
+.site-stats{margin:32px 0 6px}
+.site-stats__list{
+  list-style:none;margin:0;padding:20px 0;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)
+}
+.site-stats__item{
+  display:flex;flex-direction:column;align-items:center;gap:5px;
+  border-right:1px solid var(--line)
+}
+.site-stats__item:last-child{border-right:0}
+.site-stats__item b{
+  font-size:clamp(24px,3.2vw,31px);line-height:1.1;font-weight:600;
+  color:var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.01em
+}
+.site-stats__item--date b{font-size:clamp(18px,2.3vw,22px);letter-spacing:.01em}
+.site-stats__item span{font-size:12.5px;line-height:1.4;color:var(--muted);letter-spacing:.06em}
+@media (max-width:640px){
+  .site-stats__list{grid-template-columns:repeat(2,1fr);row-gap:20px}
+  .site-stats__item:nth-child(2n){border-right:0}
+}
