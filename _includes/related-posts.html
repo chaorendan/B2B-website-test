@@ -1,0 +1,31 @@
+{%- comment -%}
+  相关阅读：按标签交集取最近 3 篇。
+  不按"相关度"排序——Liquid 里排字符串代价高，而同标签 + 时间近对读者已经够用。
+  同语言过滤：中文文章不把英文文章推出来（反之亦然）。
+{%- endcomment -%}
+{%- assign _rel = 0 -%}
+{%- for _p in site.posts -%}
+  {%- if _p.url == page.url -%}{%- continue -%}{%- endif -%}
+  {%- if _p.lang != page.lang -%}{%- continue -%}{%- endif -%}
+  {%- assign _hit = false -%}
+  {%- for _t in page.tags -%}
+    {%- if _p.tags contains _t -%}{%- assign _hit = true -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if _hit -%}
+    {%- if _rel == 0 %}
+    <section class="post-related" aria-labelledby="post-related-heading">
+      <h2 class="post-related__title" id="post-related-heading">相关阅读</h2>
+      <ul class="post-related__list">
+    {%- endif %}
+        <li class="post-related__item">
+          <a class="post-related__link" href="{{ _p.url | relative_url }}">{{ _p.title | escape }}</a>
+          <time class="post-related__meta" datetime="{{ _p.date | date_to_xmlschema }}">{{ _p.date | date: "%Y-%m" }}</time>
+        </li>
+    {%- assign _rel = _rel | plus: 1 -%}
+    {%- if _rel >= 3 -%}{%- break -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if _rel > 0 %}
+      </ul>
+    </section>
+{%- endif -%}

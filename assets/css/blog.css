@@ -461,3 +461,34 @@ a.col-card:hover,a.col-card:focus-visible{border-color:var(--accent2);box-shadow
 }
 .post-faq .site-faq__q{font-size:15px;line-height:1.75;opacity:.9;padding:12px 26px 12px 2px}
 .post-faq .site-faq__a p{font-size:14.5px;line-height:1.9;opacity:.78}
+
+/* ---------- 相关阅读（_includes/related-posts.html，按标签交集自动生成） ----------
+   用列表而非卡片：紧挨着 post-nav 的两张卡片，再做卡片会重复视觉。 */
+.post-related{margin:0 0 22px}
+.post-related__title{
+  margin:0 0 10px;padding-bottom:8px;
+  font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--muted);
+  border-bottom:1px solid var(--line)
+}
+.post-related__list{list-style:none;margin:0;padding:0}
+.post-related__item{
+  display:flex;align-items:baseline;gap:12px;padding:9px 0;
+  border-bottom:1px solid var(--line)
+}
+.post-related__item:last-child{border-bottom:0}
+.post-related__link{
+  flex:1 1 auto;min-width:0;
+  font-size:15px;line-height:1.6;color:var(--text);
+  text-decoration:none;border-bottom:1px solid transparent;
+  transition:border-color .2s ease,color .2s ease
+}
+.post-related__link:hover,.post-related__link:focus-visible{
+  color:var(--accent);border-bottom-color:var(--accent)
+}
+.post-related__meta{
+  flex:0 0 auto;font-size:12px;color:var(--muted);
+  font-variant-numeric:tabular-nums
+}
+@media (max-width:640px){
+  .post-related__item{flex-direction:column;gap:2px;align-items:flex-start}
+}
