@@ -113,4 +113,4 @@ A：站主本人就在26年初就提前买入了北部湾港 (000582)股票，�
 
 而真正重要的，**不是工程本身，是工程背后的人**。是那些在1968年扛着经纬仪走进荒山的人，是那些等了半个多世纪的人，是那些即将因为这条运河而改变生存方式的人。
 
-**延伸阅读**：[梧州龟苓膏：它不是你以为的那种膏](/blog/wuzhou-guilinggao-herbal-jelly/) ｜ [关于我](/about/) ｜ [English version](/en/blog/pinglu-canal-opening/)
+**延伸阅读**：[梧州龟苓膏：它不是你以为的那种膏](/blog/wuzhou-guilinggao-herbal-jelly/) ｜ [出海地理常识清单：24 条把「很近、成本低、市场大」换成能查的变量](/blog/overseas-geography-checklist/) ｜ [关于我](/about/) ｜ [English version](/en/blog/pinglu-canal-opening/)
