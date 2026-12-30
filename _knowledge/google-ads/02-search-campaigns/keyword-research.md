@@ -86,9 +86,9 @@ schema_type: "TechArticle"
 
 ## 前置知识
 
-在开始关键词研究之前，建议先了解以下基础概念：
-- [Google Ads 账户结构搭建]({{ site.baseurl }}/kb/google-ads/01-fundamentals/account-structure/) - 理解广告系列、广告组、关键词的层级关系
-- [广告系列类型详解]({{ site.baseurl }}/kb/google-ads/01-fundamentals/campaign-types/) - 不同类型广告系列的关键词策略差异
+在开始关键词研究之前，建议先了解以下基础概念（这两块还在整理中，暂不给链接）：
+- Google Ads 账户结构 - 理解广告系列、广告组、关键词的层级关系
+- 广告系列类型 - 不同类型广告系列的关键词策略差异
 
 ---
 
@@ -294,7 +294,7 @@ schema_type: "TechArticle"
 
 ### Q4: 关键词研究后如何应用到广告系列？
 
-**A:** 参考 [关键词匹配类型详解]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/match-types-guide/) 和 [广告组结构优化]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/ad-group-structure/) 进行下一步设置。
+**A:** 匹配类型与广告组结构两块仍在整理中。在它们上线前，按本文第四节给出的匹配策略直接建词即可，不必等。
 
 ---
 
@@ -311,15 +311,16 @@ schema_type: "TechArticle"
 
 ## 进阶阅读
 
-掌握关键词研究后，建议继续学习：
-- [关键词匹配类型详解]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/match-types-guide/) - 了解精确、词组、广泛匹配的应用场景
-- [出价策略优化指南]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/bidding-strategies/) - 根据关键词价值设置合理出价
-- [否定关键词策略]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/negative-keywords/) - 排除无效流量，提升广告效率
+掌握关键词研究后，通常要接着解决三件事：匹配类型怎么选、出价怎么定、无效流量怎么排。这三块还在整理中，上线后会在本页更新入口：
+
+- 关键词匹配类型 - 了解精确、词组、广泛匹配的应用场景
+- 出价策略优化 - 根据关键词价值设置合理出价
+- 否定关键词策略 - 排除无效流量，提升广告效率
 
 ## 相关资源
 
 - [搜索广告基础]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/search-campaign-basics/) - 搜索广告系列设置入门
-- [广告文案撰写技巧]({{ site.baseurl }}/kb/google-ads/02-search-campaigns/ad-copywriting/) - 为高意图关键词撰写高转化文案
+- 广告文案撰写技巧 - 为高意图关键词撰写高转化文案（整理中）
 
 ## 推荐工具
 

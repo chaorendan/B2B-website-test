@@ -61,7 +61,4 @@ date: 2026-05-22
 
 ## 相关分类
 
-- [基础篇]({{ site.baseurl }}/kb/google-ads/01-fundamentals/) - Google Ads 账户搭建与基础概念
-- [展示与再营销]({{ site.baseurl }}/kb/google-ads/03-display-remarketing/) - 扩大品牌触达与客户召回
-- [B2B 策略]({{ site.baseurl }}/kb/google-ads/06-b2b-strategies/) - B2B 专项投放策略
-- [优化技巧]({{ site.baseurl }}/kb/google-ads/08-optimization/) - 高级优化策略与自动化
+这一板块的上下游——基础篇、展示与再营销、B2B 策略、优化技巧——都还在整理中，暂不给链接。目前已写透的是 [API 与自动化]({{ site.baseurl }}/kb/google-ads/10-api-automation/)：Developer Token、OAuth 与 Python 脚本。

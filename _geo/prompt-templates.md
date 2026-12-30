@@ -3,7 +3,7 @@ layout: page
 title: "提示词模板库"
 seo_title: "API 接入提示词模板库 | 地理编码 热力图 商户管理 GEO协同"
 permalink: /geo/gis-toolkit/prompt-templates/
-description: "可下载的 API 接入提示词模板，覆盖地理编码、热力图可视化、商户管理、GEO × Google Ads 协同等场景。"
+description: "API 接入提示词模板的能力维度框架（A1–A10）与缺口分析，覆盖地理编码、热力图、商户管理、GEO × Google Ads 协同；模板本体整理中。"
 lang: "zh"
 ---
 
@@ -15,21 +15,25 @@ lang: "zh"
 
 ## 模板清单
 
-| # | 模板 | 能力维度 | 输入 | 输出 | 下载 |
+四个模板的口径已经定了（能力维度、输入、输出），模板本体还在写。先列出来是为了让这页的框架可核对，不是假装已经能下载。
+
+| # | 模板 | 能力维度 | 输入 | 输出 | 状态 |
 |---|------|----------|------|------|------|
-| 1 | 地理编码批量转换 | A3 | 地址 CSV | 坐标 CSV + GeoJSON | [下载]({{ site.baseurl }}/geo/gis-toolkit/prompt-templates/01-geocoding.md) |
-| 2 | 热力图可视化 | A4 | 投放数据 CSV | 交互式 HTML | [下载]({{ site.baseurl }}/geo/gis-toolkit/prompt-templates/02-heatmap.md) |
-| 3 | Google Business Profile 管理 | A6 | 门店列表 | 更新报告 + KML | [下载]({{ site.baseurl }}/geo/gis-toolkit/prompt-templates/03-gbp-management.md) |
-| 4 | GEO × Google Ads 协同 | A3+A2 | 区域评分 CSV | 出价调整日志 | [下载]({{ site.baseurl }}/geo/gis-toolkit/prompt-templates/04-geo-ads-integration.md) |
+| 1 | 地理编码批量转换 | A3 | 地址 CSV | 坐标 CSV + GeoJSON | 整理中 |
+| 2 | 热力图可视化 | A4 | 投放数据 CSV | 交互式 HTML | 整理中 |
+| 3 | Google Business Profile 管理 | A6 | 门店列表 | 更新报告 + KML | 整理中 |
+| 4 | GEO × Google Ads 协同 | A3+A2 | 区域评分 CSV | 出价调整日志 | 整理中 |
+
+> 模板写好后直接放在本页正文里，复制即可用，不做 `.md` 文件下载。
 
 ---
 
-## 使用方法
+## 使用方式（模板上线后）
 
-1. 点击上方"下载"链接，获取模板内容
-2. 替换模板中的占位符（如 `你的_API_KEY`）
-3. 将模板粘贴给 AI 工具（ChatGPT / Claude / GitHub Copilot）
-4. AI 生成的代码可直接运行
+1. 复制对应模板段落
+2. 替换占位符（如 `你的_API_KEY`）
+3. 粘贴给 AI 工具（ChatGPT / Claude / GitHub Copilot）
+4. 生成的代码需自行按官方文档核对参数，不要直接上生产
 
 ---
 
